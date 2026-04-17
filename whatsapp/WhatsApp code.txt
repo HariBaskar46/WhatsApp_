@@ -5,3 +5,5 @@ Last seen functionality
 upload functionality
 
 attach files
+
+added video audio feature
